@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Heet Shah</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">heet<span>.</span></a>
+    <button class="menu-btn" aria-label="Open menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <h1 class="page-title">Projects</h1>
+
+    <div class="filters">
+      <button class="filter on" data-filter="all">All</button>
+      <button class="filter" data-filter="web">Web</button>
+      <button class="filter" data-filter="cpp">C++</button>
+    </div>
+
+    <div class="grid">
+
+      <article class="card" data-type="web">
+        <div class="banner b1">URL</div>
+        <div class="card-body">
+          <h3>URL Shortener</h3>
+          <p>Turns long URLs into short shareable links and redirects visitors to the original address. The Express.js REST APIs generate unique short codes, store the mappings in MongoDB and handle the redirects. The interface is responsive and has a copy button for the new link.</p>
+          <ul class="chips small"><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+
+        </div>
+      </article>
+
+      <article class="card" data-type="web">
+        <div class="banner b2">SORT</div>
+        <div class="card-body">
+          <h3>Sorting Algorithm Visualizer</h3>
+          <p>An interactive app that animates Bubble, Selection, Merge and Quick Sort in real time. A speed slider lets you slow things down to follow what each algorithm is doing.</p>
+          <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+
+        </div>
+      </article>
+
+      <article class="card" data-type="cpp">
+        <div class="banner b3">BANK</div>
+        <div class="card-body">
+          <h3>Bank Management System</h3>
+          <p>A banking transaction system built with OOP. It supports account creation, deposits, withdrawals and balance checks, using classes, inheritance and encapsulation to keep the code modular.</p>
+          <ul class="chips small"><li>C++</li><li>OOP</li></ul>
+          
+        </div>
+      </article>
+
+      <article class="card" data-type="cpp">
+        <div class="banner b4">XO</div>
+        <div class="card-body">
+          <h3>Tic Tac Toe Game</h3>
+          <p>A console version of Tic Tac Toe that handles player moves, winner detection and draws, written to be simple and efficient.</p>
+          <ul class="chips small"><li>C++</li></ul>
+          
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Heet Shah · Ahmedabad, Gujarat</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
